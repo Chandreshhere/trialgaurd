@@ -15,4 +15,3 @@ ios/
 android/
 .env*.local
 shots/
-config.bat
